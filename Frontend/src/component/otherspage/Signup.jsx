@@ -108,7 +108,7 @@ const SignUp = () => {
           >
             <div className="flex items-center gap-4 py-4">
             <MdSchool className="text-5xl text-white" />
-            <h1 className="text-white text-xl font-semibold">Education And Communication Platform</h1>
+            <h1 className="text-white text-xl font-semibold">BRACU Study Hub</h1>
           </div>
             <div className="text-white pt-48 flex flex-col items-center justify-center">
               <h2 className="text-3xl font-bold mb-4">
